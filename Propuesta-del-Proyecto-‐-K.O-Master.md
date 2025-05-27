@@ -148,12 +148,12 @@ El combate se centra en la **estrategia rápida** y la **ejecución precisa** de
 - **Carga de definitiva:** Se activa tras realizar suficientes ataques
 - **Efectos de impacto:** Retroalimentación visual y sonora
 
-#### Sistema de Daño REVISAR ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️
+#### Sistema de Daño
 ```
-Golpe básico:     10-15 puntos
-Patada básica:    15-20 puntos
-Combo especial:   20-25 puntos
-Definitiva:       30-50 puntos
+Golpe básico:     3% puntos
+Patada básica:    5% puntos
+Combo especial:   7% puntos
+Definitiva:       20% puntos
 ```
 ---
 
@@ -178,8 +178,6 @@ Definitiva:       30-50 puntos
 1. **Equidad:** Ambos jugadores inician con las mismas condiciones
 2. **Reset:** La vida se restaura al 100% en cada nueva ronda
 3. **Habilidades:** Todas las técnicas están disponibles desde el inicio a excepcion de la definitiva. 
-4. **Tiempo:** Cada ronda tiene un límite de tiempo (99 segundos)
-5. **Empate:** Si el tiempo se agota, gana quien tenga más vida
 
 ---
 
@@ -193,14 +191,7 @@ Los jugadores pueden elegir entre diversos mapas o seleccionar uno aleatoriament
 - **Equilibrio:** Todos los mapas son funcionalmente equivalentes
 - **Música temática:** Cada escenario tiene su banda sonora única
 
-### Escenarios Disponibles REVISAR ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️
-1. **Biblioteca:** Ambiente silencioso con estanterías de fondo
-2. **Cafetería:** Zona colorida con mesas y sillas
-3. **Gimnasio:** Espacio amplio con equipamiento deportivo
-4. **Patio central:** Área exterior con jardines y bancos
-5. **Laboratorio:** Ambiente académico con equipos científicos
-
-### Aspecto visual:
+### Posible aspecto visual:
 
 ![Captura](https://github.com/user-attachments/assets/29113db1-9793-4bd0-a91d-bfccea422802)
 
