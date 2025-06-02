@@ -1,7 +1,7 @@
 # 🥋 Bienvenido a la Wiki de **K.O Master** 🥊
 
 ¡Gracias por visitar el proyecto **K.O Master**!  
-Este es un videojuego de **pelea 2 versus 2** en el que podrás combatir desde tu computadora contra otro jugador, ya sea de manera **local** o **online**.
+Este es un videojuego de **pelea 2 versus 2** en el que podrás combatir desde tu computadora contra otro jugador, ya sea de manera **local** u **online**.
 
 ---
 
