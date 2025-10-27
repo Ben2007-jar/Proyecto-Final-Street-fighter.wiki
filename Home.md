@@ -1,6 +1,6 @@
-# 🐍 Bienvenido a la Wiki de Snake Infinite - 
+# 🥊 K.O Master - Documentación Completa
 
-**Una reinvención moderna del clásico Snake con mapa infinito, power-ups y modo multijugador.**
+**Un videojuego de pelea 2D que combina mecánicas clásicas con acción dinámica**
 
 ---
 
@@ -8,183 +8,206 @@
 
 - [**Concepto y Trama**](#concepto-y-trama)
 - [**Vista y Aspecto Gráfico**](#vista-y-aspecto-gráfico)
-- [**Modos de Juego**](#modos-de-juego)
+- [**Personajes**](#personajes)
 - [**Controles del Juego**](#controles-del-juego)
 - [**Mecánicas del Juego**](#mecánicas-del-juego)
 - [**Reglas y Objetivos**](#reglas-y-objetivos)
-- [**Power-Ups y Obstáculos**](#power-ups-y-obstáculos)
-- [**Multijugador**](#multijugador)
+- [**Mapas y Escenarios**](#mapas-y-escenarios)
 - [**Especificaciones Técnicas**](#especificaciones-técnicas)
 
 ---
 
-## 🧩 Concepto y Trama
+## Concepto y Trama
 
-**Snake Infinite** es una versión moderna del clásico juego *Snake*, combinando la simplicidad original con mecánicas contemporáneas inspiradas en *Slither.io*.  
-El jugador controla una serpiente que se desplaza libremente por un **mapa infinito**, recolectando comida para crecer y ganar puntos.  
-A medida que la serpiente se hace más grande, el desafío aumenta: debe evitar colisionar con su propio cuerpo u otras serpientes (en modo multijugador).  
+**K.O Master** es un videojuego de pelea en 2D con mecánicas clásicas de lucha ambientado en un entorno escolar. En este universo, dos profesores se enfrentan en intensos duelos donde cada uno posee una habilidad única que refleja su personalidad.
 
-### 🎯 Objetivo del Proyecto
+### Características Principales
 
-Desarrollar un videojuego completo utilizando **Java 8** y el framework **LibGDX v1.13.1**, con el propósito de:
-- Aplicar conocimientos técnicos de programación y diseño de videojuegos.  
-- Investigar el uso de **LibGDX** para gráficos 2D, sonido y animación.  
-- Crear un juego que combine **jugabilidad clásica** con **elementos modernos**.  
-
-### 🧠 Características Principales
-
-- **Mapa infinito y procedural**  
-- **Power-ups** que alteran el ritmo del juego  
-- **Estilo retro-modernizado**  
-- **Modo un jugador y multijugador en red**  
-- **Efectos visuales y sonoros inmersivos**  
+- **Personajes únicos:** Cada luchador tiene su propio estilo y definitiva
+- **Ambientación escolar:** Escenarios inspirados en la vida académica
+- **Audio inmersivo:** Efectos de sonido personalizados por personaje
 
 ---
 
-## 🎨 Vista y Aspecto Gráfico
+## Vista y Aspecto Gráfico
 
 ### Estilo Visual
 
-El juego adopta un **diseño minimalista y retro**, recordando los orígenes del Snake clásico, pero con toques visuales modernos.
-
-#### Elementos visuales
-- **Entorno:** Fondo claro con cuadrícula dinámica que sugiere movimiento infinito.  
-- **Serpiente:** Compuesta por segmentos simples que cambian de color según el jugador o los power-ups activos.  
-- **Comida:** Píxeles o esferas de colores brillantes que se distribuyen aleatoriamente en el mapa.  
-- **Power-Ups:** Íconos con animaciones suaves que destacan visualmente.  
-
-#### Estilo general
-- **Perspectiva:** Top-down (vista cenital)  
-- **Animaciones:** Transiciones fluidas entre movimientos y efectos de crecimiento  
-- **Sonido:** Música ambiental ligera + efectos de recolección y colisión  
+El juego adopta un **estilo gráfico 2D** basandose en juegos clasicos. Los personajes y los escenarios seran basados en un ambiente real incluyendo diferentes efectos de inmersion agregando presencia al juego. 
 
 ---
 
-## 🎮 Modos de Juego
+## Personajes
 
-| Modo | Descripción | Objetivo |
-|------|--------------|-----------|
-| **Clásico** | Controlás una serpiente en un mapa infinito recolectando comida para crecer. | Alcanzar la mayor puntuación posible antes de colisionar. |
-| **Competitivo (Multijugador)** | Dos o más jugadores compiten en línea en el mismo mapa. | Sobrevivir más tiempo y recolectar más comida. |
-| **Supervivencia** | Modo contrarreloj donde el espacio se vuelve más difícil con el tiempo. | Resistir la mayor cantidad de tiempo posible. |
+> **Nota:** Los personajes descritos pueden estar sujetos a cambios durante el desarrollo.
+
+### Ataques Básicos Universales
+
+Todos los personajes comparten tres ataques fundamentales:
+
+| Ataque | Función | Daño | Características |
+|--------|---------|------|----------------|
+| **Golpe** | Puñetazos consecutivos | Medio | Rápido, cadenas de combo |
+| **Patada** | Ataque con empuje | Alto | Empuja al oponente, daño considerable |
+| **Bloqueo** | Defensa cruzada | - | Reduce daño recibido |
 
 ---
 
-## ⌨️ Controles del Juego
+### De Reyes
 
-Los controles están diseñados para ser simples e intuitivos, optimizados tanto para teclado como para pantallas táctiles.
+**Descripción:** Es un profesor robusto y amigable que esconde una fuerza impresionante detrás de su apariencia tranquila. Siempre va vestido con su característico buzo gris, joggings cómodos y zapatillas simples.
+
+#### Audio
+- **Ataques básicos:** Sonidos masculinos compartidos
+- **Definitiva:** Audio único y personalizado
+
+#### Habilidad Definitiva: "Dominio de Red"
+- **Efecto:** Onda roja que inmoviliza al oponente
+- **Duración:** Varios segundos de paralización
+- **Daño:** Drenaje progresivo de energía
+- **Estrategia:** Control de campo y presión temporal
+
+**Apariencia visual:**
+
+![Captura](https://github.com/user-attachments/assets/c4471a22-0859-4f87-b242-dd7734d2c8ca)
+
+---
+
+### Pardella
+
+**Descripción:** Es una profesora con una fuerte presencia y segura de sí misma. Viste un elegante vestido rojo sencillo y su largo cabello rizado la caracteriza, proyectando autoridad y determinación.
+
+#### Audio
+- **Ataques básicos:** Sonidos femeninos compartidos
+- **Definitiva:** Audio único y personalizado
+
+#### Habilidad Definitiva: "Informe Final"
+- **Efecto:** Ataque devastador con aturdimiento
+- **Impacto:** Reduce las defensas del oponente
+- **Daño:** Reducción significativa de vida
+- **Estrategia:** Golpe decisivo para cambiar el rumbo del combate
+
+**Apariencia visual:**
+
+![Captura](https://github.com/user-attachments/assets/43cff80d-cd02-443c-8cdc-8c1335a20685)
+
+---
+
+## Controles del Juego
+
+Los controles están diseñados para ser **simples y accesibles**, pero permiten ejecutar combos y técnicas avanzadas con facilidad.
+
+### Jugador 1
 
 | Acción | Tecla | Descripción |
 |--------|-------|-------------|
-| **Mover arriba** | `↑` | Cambia la dirección de la serpiente hacia arriba |
-| **Mover abajo** | `↓` | Cambia la dirección hacia abajo |
-| **Mover izquierda** | `←` | Cambia la dirección hacia la izquierda |
-| **Mover derecha** | `→` | Cambia la dirección hacia la derecha |
-| **Pausar juego** | `P` | Detiene el juego temporalmente |
-| **Confirmar / Reanudar** | `Enter` | Reinicia o continúa el juego |
+| **Saltar** | `↑` | Movimiento vertical |
+| **Agacharse** | `↓` | Posición baja |
+| **Izquierda** | `←` | Movimiento horizontal |
+| **Derecha** | `→` | Movimiento horizontal |
+| **Golpe** | `P` | Ataque básico de puño |
+| **Patada** | `O` | Ataque básico de pierna |
+| **Bloqueo** | `I` | Defensa |
+| **Definitiva** | `P + O` | Habilidad especial |
+
+#### Combos Especiales (Mirando a la derecha)
+- **`→ + O`:** Ataque en movimiento hacia adelante
+- **`↓ + O`:** Ataque a corta distancia
+- **`← + O`:** Ataque a distancia
+
+### Jugador 2
+
+| Acción | Tecla | Descripción |
+|--------|-------|-------------|
+| **Saltar** | `W` | Movimiento vertical |
+| **Agacharse** | `S` | Posición baja |
+| **Izquierda** | `A` | Movimiento horizontal |
+| **Derecha** | `D` | Movimiento horizontal |
+| **Golpe** | `F` | Ataque básico de puño |
+| **Patada** | `G` | Ataque básico de pierna |
+| **Bloqueo** | `H` | Defensa |
+| **Definitiva** | `F + G` | Habilidad especial |
+
+#### Combos Especiales (Mirando a la derecha)
+- **`D + G`:** Ataque en movimiento hacia adelante
+- **`S + G`:** Ataque a corta distancia
+- **`A + G`:** Ataque a distancia
 
 ---
 
-## ⚙️ Mecánicas del Juego
+## Mecánicas del Juego
 
-### Crecimiento de la Serpiente
-Cada vez que la serpiente come una pieza de comida:
-- Su cuerpo se alarga.  
-- La velocidad puede aumentar levemente.  
-- Se incrementa la puntuación.  
+### Sistema de Combate
 
-### Mapa Infinito
-El entorno no tiene límites.  
-Cuando la serpiente llega al borde, el mapa se genera proceduralmente de forma continua, simulando un espacio sin fin.
+El combate se centra en la **estrategia rápida** y la **ejecución precisa** desde el jugador:
 
-### Colisiones
-- Si la serpiente **colisiona con su propio cuerpo**, el juego termina.  
-- En modo multijugador, si colisiona con otra serpiente, se **desintegra en comida**.
+#### Mecánicas Principales
+- **Ataques básicos:** Golpes y patadas estándar
+- **Sistema de bloqueo:** Mitiga el daño recibido
+- **Combos especiales:** Combinaciones de teclas para ataques únicos
+- **Carga de definitiva:** Se activa tras realizar suficientes ataques
+- **Efectos de impacto:** Retroalimentación visual y sonora
 
-### Sistema de Puntuación
+#### Sistema de Daño
 ```
-Comida básica:     +10 puntos
-Power-up común:    +25 puntos
-Power-up raro:     +50 puntos
-Sobrevivir 1 min:  +100 puntos
+Golpe básico:     3% puntos
+Patada básica:    5% puntos
+Combo especial:   7% puntos
+Definitiva:       20% puntos
 ```
-
 ---
 
-## 📜 Reglas y Objetivos
+## Reglas y Objetivos
 
 ### Objetivo Principal
-Recolectar la mayor cantidad de comida posible sin chocar con otras serpientes ni con tu propio cuerpo.
+**Derrotar al oponente** reduciendo su barra de vida a cero antes de ser derrotado.
 
-### Reglas Básicas
-1. La serpiente crece al comer.  
-2. Cuanto más larga sea, más difícil será maniobrar.  
-3. El juego termina al colisionar.  
-4. Los power-ups otorgan habilidades temporales.  
-5. En multijugador, las serpientes eliminadas se transforman en comida.  
+### Sistema de Rondas
 
-### Progresión
-- La dificultad aumenta con el tiempo: más comida, power-ups y serpientes enemigas.  
-- El juego premia la supervivencia y la estrategia.  
+#### Formato de Juego
+- **Victoria:** Mejor de 3 rondas (configurable a mejor de 5)
+- **Vida inicial:** 100% al comenzar cada ronda
+- **Condición de victoria:** Primer jugador en ganar 2 de 3 rondas
 
----
+#### Estados Especiales
+- **Estado crítico:** Se activa al bajar del 30% de vida
+- **Indicador visual:** Alerta roja intermitente
+- **Efectos:** Mayor velocidad de carga de definitiva
 
-## ⚡ Power-Ups y Obstáculos
-
-| Power-Up | Efecto | Duración |
-|-----------|---------|----------|
-| **Velocidad Turbo** | Aumenta temporalmente la velocidad de movimiento. | 5 segundos |
-| **Escudo Protector** | Permite atravesar obstáculos sin morir. | 3 segundos |
-| **Corte de Longitud** | Reduce el tamaño de la serpiente, facilitando el control. | Instantáneo |
-| **Atracción Magnética** | Atrae la comida cercana automáticamente. | 4 segundos |
-
-> Los power-ups aparecen aleatoriamente en el mapa y desaparecen si no son recogidos a tiempo.
+### Reglas del Combate
+1. **Equidad:** Ambos jugadores inician con las mismas condiciones
+2. **Reset:** La vida se restaura al 100% en cada nueva ronda
+3. **Habilidades:** Todas las técnicas están disponibles desde el inicio a excepcion de la definitiva. 
 
 ---
 
-## 🌐 Multijugador
+## Mapas y Escenarios
 
-### Descripción General
-El modo multijugador permite que varios jugadores se conecten al mismo entorno infinito, compitiendo o colaborando en tiempo real.
+Los jugadores pueden elegir entre diversos mapas o seleccionar uno aleatoriamente. Todos los escenarios están **inspirados en la vida escolar real**:
 
-### Modos de Competencia
+### Diseño de Mapas
+- **Estilo realista:** Recreación fiel de espacios educativos
+- **Variedad visual:** Diferentes ambientaciones y atmósferas
+- **Equilibrio:** Todos los mapas son funcionalmente equivalentes
+- **Música temática:** Cada escenario tiene su banda sonora única
 
-| Modo | Descripción | Objetivo |
-|------|--------------|-----------|
-| **Versus** | Jugadores compiten por la mayor puntuación. | Comer más y sobrevivir más tiempo. |
-| **Supervivencia** | El último jugador en pie gana. | Evitar colisiones el mayor tiempo posible. |
-| **Cooperativo (opcional)** | Los jugadores comparten puntos y crecen juntos. | Mantenerse vivos el máximo tiempo posible. |
+### Posible aspecto visual:
 
-### Dinámica
-- Cada jugador controla una serpiente de color único.  
-- Cuando una serpiente muere, deja tras de sí restos que pueden ser recogidos.  
-- El sistema actualiza la tabla de posiciones en tiempo real.  
+![Captura](https://github.com/user-attachments/assets/29113db1-9793-4bd0-a91d-bfccea422802)
 
 ---
 
-## 💻 Especificaciones Técnicas
+## Especificaciones Técnicas
 
-| Elemento | Descripción |
-|-----------|--------------|
-| **Plataforma** | PC (Windows) |
-| **Motor** | LibGDX v1.12.1 |
-| **Lenguaje** | Java 8 update 241 |
-| **Resolución** | Escalable a diferentes pantallas |
-| **Modo de juego** | Un jugador y multijugador (en red) |
-| **Controles** | Teclado / Pantalla táctil |
-| **Recursos externos** | Sprites, sonidos y música libres de derechos |
+### Requisitos del Sistema
+- **Plataforma:** PC (Windows)
+- **Motor:** LibGDX v1.13.5.1
+- **Lenguaje:** Java
+- **Controles:** Teclado (2 jugadores simultáneos)
 
 ---
 
-## 🔬 Temas de Investigación
+**¡Gracias por tu interés en K.O Master!**
 
-1. **LibGDX:** Arquitectura, manejo de escenas, gráficos y eventos.  
-2. **Sprites y Gráficos 2D:** Diseño y animación de la serpiente y el entorno.  
-3. **Sonido:** Integración de efectos y música con LibGDX.  
-4. **Multijugador:** Comunicación en red y sincronización entre jugadores.  
-5. **Optimización:** Manejo eficiente del mapa infinito y rendimiento general.  
+*¿Listo para demostrar quién es el verdadero maestro del K.O?*
 
----
-
-**¡Gracias por tu interés en Snake Infinite!**  
-*¿Listo para convertirte en la serpiente más grande del mapa?* 🐍💫
