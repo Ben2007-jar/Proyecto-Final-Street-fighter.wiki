@@ -47,8 +47,8 @@ Todos los personajes comparten tres ataques fundamentales:
 
 | Ataque | Función | Daño | Características |
 |--------|---------|------|----------------|
-| **Golpe** | Puñetazos consecutivos | Medio | Rápido, cadenas de combo |
-| **Patada** | Ataque con empuje | Alto | Empuja al oponente, daño considerable |
+| **Golpe** | Ataque debil | Medio | Rápido |
+| **Patada** | Ataque fuerte | Alto | daño considerable |
 | **Bloqueo** | Defensa cruzada | - | Reduce daño recibido |
 
 ---
@@ -102,36 +102,22 @@ Los controles están diseñados para ser **simples y accesibles**, pero permiten
 | Acción | Tecla | Descripción |
 |--------|-------|-------------|
 | **Saltar** | `↑` | Movimiento vertical |
-| **Agacharse** | `↓` | Posición baja |
 | **Izquierda** | `←` | Movimiento horizontal |
 | **Derecha** | `→` | Movimiento horizontal |
-| **Golpe** | `P` | Ataque básico de puño |
-| **Patada** | `O` | Ataque básico de pierna |
-| **Bloqueo** | `I` | Defensa |
-| **Definitiva** | `P + O` | Habilidad especial |
-
-#### Combos Especiales (Mirando a la derecha)
-- **`→ + O`:** Ataque en movimiento hacia adelante
-- **`↓ + O`:** Ataque a corta distancia
-- **`← + O`:** Ataque a distancia
+| **Golpe** | `k` | Ataque básico de puño |
+| **Patada** | `l` | Ataque básico de pierna |
+| **Bloqueo** | `↓` | Defensa |
 
 ### Jugador 2
 
 | Acción | Tecla | Descripción |
 |--------|-------|-------------|
 | **Saltar** | `W` | Movimiento vertical |
-| **Agacharse** | `S` | Posición baja |
 | **Izquierda** | `A` | Movimiento horizontal |
 | **Derecha** | `D` | Movimiento horizontal |
 | **Golpe** | `F` | Ataque básico de puño |
 | **Patada** | `G` | Ataque básico de pierna |
-| **Bloqueo** | `H` | Defensa |
-| **Definitiva** | `F + G` | Habilidad especial |
-
-#### Combos Especiales (Mirando a la derecha)
-- **`D + G`:** Ataque en movimiento hacia adelante
-- **`S + G`:** Ataque a corta distancia
-- **`A + G`:** Ataque a distancia
+| **Bloqueo** | `S` | Defensa |
 
 ---
 
@@ -144,16 +130,12 @@ El combate se centra en la **estrategia rápida** y la **ejecución precisa** de
 #### Mecánicas Principales
 - **Ataques básicos:** Golpes y patadas estándar
 - **Sistema de bloqueo:** Mitiga el daño recibido
-- **Combos especiales:** Combinaciones de teclas para ataques únicos
-- **Carga de definitiva:** Se activa tras realizar suficientes ataques
 - **Efectos de impacto:** Retroalimentación visual y sonora
 
 #### Sistema de Daño
 ```
-Golpe básico:     3% puntos
-Patada básica:    5% puntos
-Combo especial:   7% puntos
-Definitiva:       20% puntos
+Golpe básico:     5% puntos
+Patada básica:    8% puntos
 ```
 ---
 
@@ -172,12 +154,10 @@ Definitiva:       20% puntos
 #### Estados Especiales
 - **Estado crítico:** Se activa al bajar del 30% de vida
 - **Indicador visual:** Alerta roja intermitente
-- **Efectos:** Mayor velocidad de carga de definitiva
 
 ### Reglas del Combate
 1. **Equidad:** Ambos jugadores inician con las mismas condiciones
 2. **Reset:** La vida se restaura al 100% en cada nueva ronda
-3. **Habilidades:** Todas las técnicas están disponibles desde el inicio a excepcion de la definitiva. 
 
 ---
 
